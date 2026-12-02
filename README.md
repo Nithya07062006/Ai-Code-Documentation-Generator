@@ -1,18 +1,10 @@
+
 # CodeDocs AI – AI-Powered Code Documentation Generator
-> **"Transform Your Code into Clear Documentation."**
-
+**"Transform Your Code into Clear Documentation."**
 CodeDocs AI is an intelligent platform designed for developers, engineering teams, and academic students to automatically generate technical documentation, code explanations, docstrings, API descriptions, and usage examples from source code.
-
----
-
 ## 🚀 MVP: AI Documentation Workflow
-
-The application includes a React frontend and an Express API. The MVP workflow supports account registration and login, authenticated code documentation with Ollama, MongoDB persistence, document history, and saved-document bookmarks. The protected admin console includes live account/usage management and platform-wide generated-document review. Some collaboration and secondary analytics screens still use sample data.
-
----
-
+The application includes a React frontend and an Express API. The MVP workflow supports account registration and login, authenticated code documentation with Ollama, MongoDB persistence, document history, and saved-document bookmarks. The protected admin console includes live account/usage management and platform-wide generated-document review. Some collaboration and secondary analytics screens still use sample d
 ## 🛠️ Technology Stack
-
 - **Framework**: React 18 + Vite + TypeScript
 - **Styling**: Tailwind CSS + Custom dark/light design system
 - **Routing**: React Router DOM v6
@@ -21,11 +13,8 @@ The application includes a React frontend and an Express API. The MVP workflow s
 - **Transitions & Animations**: Framer Motion
 - **Utilities**: `clsx`, `tailwind-merge`
 
----
-
 ## 📂 Project Structure
 
-```
 src/
 ├── assets/
 │   └── logo.svg                 # Application vector mark
@@ -181,3 +170,5 @@ npm run build
 ```bash
 npm run preview
 ```
+# Ai-Code-Documentation-Generator
+>>>>>>> 04327d438b501166b3c0ebcc4b124706c22e1a65
